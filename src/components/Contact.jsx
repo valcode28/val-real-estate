@@ -46,17 +46,21 @@ const Contact = () => {
                 <div className='flex flex-wrap'>
                     <div className='w-full md:w-1/2 text-left'>
                         Your Name
-                        <input className='w-full border border-gray-300 rounded py-3 px-4 mt-2' type="text" name='Name' placeholder='Your Name' required />
+                        <input className='w-full border border-gray-300 rounded py-3 px-4 mt-2' type="text" name='Name' placeholder='Valeria' required />
                     </div>
                     <div className='w-full md:w-1/2 text-left md:pl-4'>
                         Your Email
-                        <input className='w-full border border-gray-300 rounded py-3 px-4 mt-2' type="email" name='Email' placeholder='Your Email' required />
+                        <input className='w-full border border-gray-300 rounded py-3 px-4 mt-2' type="email" name='Email' placeholder='Valeriagreenxx@gmail.com' required />
+                    </div>
+                    <div className='w-full md:w-1/2 md:pl-4'>
+                        Phone
+                        <input className='w-full border border-gray-300 rounded py-3 px-4 mt-2 ' type="contact" name='Contact' placeholder='08088987072' required />
                     </div>
                 </div>
                 <div>
                     Message
                     <textarea className='w-full border border-gray-300 rounded py-3 px-4 mt-2 h-48 resize-none'
-                        name="Message" placeholder='Message' required></textarea>
+                        name="Message" placeholder='Tell us how we can help you' required></textarea>
                 </div>
                 <button className='bg-purple-800 text-white py-2 px-12 mb-10 rounded'>{result ? result : "Send Message"}</button>
             </form>
